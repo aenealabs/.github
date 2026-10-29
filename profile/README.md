@@ -61,7 +61,7 @@ A suite of AI tools for IT product leadership in engineering organizations. Ever
 
 ## Upcoming projects
 
-- **An interactive AI Engineering learning platform for grades 8-12 for my local community schools.
+- **An interactive AI Engineering learning platform for grades 9-12 for my local community schools.
 - **SSDLC Checker** &mdash; collects secure-development evidence from repositories and backlogs, maps it to NIST SSDF practices, and writes a gap report that cites the evidence.
 
 ## About the name
