@@ -61,11 +61,6 @@ A suite of AI tools for IT product leadership in engineering organizations. Ever
 - [**Support Pilot**](https://github.com/aenealabs/support-pilot) &mdash; answers engineering-system questions only from the knowledge base, with every step quoted and checked, and says so when it does not know; turns recurring tickets into problems to fix and drafts the missing articles for a person to approve.
 - [**App Portfolio**](https://github.com/aenealabs/app-portfolio) &mdash; application rationalization and license intelligence: rules propose invest, tolerate, migrate, or eliminate from usage, technical health, and overlap with the PLM platform; the model reads contracts and code checks every quoted term before renewal deadlines, spare seats, and true-up exposure are computed; legacy apps on Active Directory are counted read-only over LDAPS.
 
-## Upcoming projects
-
-- [**AI Engineering**](https://github.com/aenealabs/ai-engineering) &mdash; an interactive AI Engineering learning platform for grades 9-12 for my local community schools.
-- **SSDLC Checker** &mdash; collects secure-development evidence from repositories and backlogs, maps it to NIST SSDF practices, and writes a gap report that cites the evidence.
-
 ---
 
 <p align="center">
