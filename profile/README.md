@@ -9,6 +9,8 @@
 
 Aenea Labs is the portfolio of **LaVon Rutledge**: AI agent infrastructure and security engineering, designed for regulated industries where every automated decision has to be explained, tested, and approved by a person.
 
+Aenea Labs takes its name from Aenea, a central character in Dan Simmons's [*The Rise of Endymion*](https://en.wikipedia.org/wiki/The_Rise_of_Endymion) (1997), the fourth and final novel of the Hyperion Cantos. In the book, Aenea is the child of a human and an artificial intelligence.
+
 ## Principles
 
 - **Regulated first.** Audit trails, human approval, and least privilege are designed in from the start; simpler environments get them for free.
@@ -63,10 +65,6 @@ A suite of AI tools for IT product leadership in engineering organizations. Ever
 
 - **An interactive AI Engineering learning platform for grades 9-12 for my local community schools.
 - **SSDLC Checker** &mdash; collects secure-development evidence from repositories and backlogs, maps it to NIST SSDF practices, and writes a gap report that cites the evidence.
-
-## About the name
-
-Aenea Labs takes its name from Aenea, a central character in Dan Simmons's [*The Rise of Endymion*](https://en.wikipedia.org/wiki/The_Rise_of_Endymion) (1997), the fourth and final novel of the Hyperion Cantos. In the book, Aenea is the child of a human and an artificial intelligence.
 
 ---
 
