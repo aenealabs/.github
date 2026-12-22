@@ -63,7 +63,7 @@ A suite of AI tools for IT product leadership in engineering organizations. Ever
 
 ## Upcoming projects
 
-- [**AI Engineering**](https://github.com/lavrut/ai-engineering) &mdash; an interactive AI Engineering learning platform for grades 9-12 for my local community schools.
+- [**AI Engineering**](https://github.com/aenealabs/ai-engineering) &mdash; an interactive AI Engineering learning platform for grades 9-12 for my local community schools.
 - **SSDLC Checker** &mdash; collects secure-development evidence from repositories and backlogs, maps it to NIST SSDF practices, and writes a gap report that cites the evidence.
 
 ---
